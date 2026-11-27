@@ -1,4 +1,4 @@
-# Hello, world! 👋
+# Hello
 
 I’m Alexander, a DevOps Engineer with hands-on experience in Linux administration, infrastructure automation, CI/CD and containerized deployments. I’m particularly interested in DevSecOps, infrastructure security and reliable self-hosted services.
 
