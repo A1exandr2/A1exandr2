@@ -80,5 +80,5 @@ I also work with AI infrastructure, local large language models (LLMs) and retri
 
 ## 🏆 Experience & achievements
 
-- **T1 IT Camp winner** — contributed to the AI Deputy Manager project, focusing on DevOps infrastructure and automation.
+- **T1 IT Camp winner** — contributed to the AI Deputy Manager project, focusing on DevOps infrastructure and automation. ( the winner's certificate - https://clck.ru/3Wm3ZY )
 - **DevOps experience** — Linux server administration, CI/CD, container orchestration, security checks, monitoring and database backups.
