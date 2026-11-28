@@ -4,11 +4,11 @@ I’m Alexander, a DevOps Engineer with hands-on experience in Linux administrat
 
 I also work with AI infrastructure, local large language models (LLMs) and retrieval-augmented generation (RAG). My experience includes deploying Ollama with Qwen and Nomic Embed models, including CPU-only environments.
 
-## 🌐 My Socials
+## My Socials
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/s_kukl) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:skuklin546@gmail.com)
 
-## 💻 Tech Stack
+## Tech Stack
 
 <!-- Each badge links to documentation or a reference resource. Generic symbols are used where a brand icon was unavailable. Loki and Tempo use the Grafana family logo. Qwen monochrome vector: Lobe Icons (MIT), https://github.com/lobehub/lobe-icons/blob/master/src/Qwen/components/Mono.tsx -->
 
@@ -78,7 +78,7 @@ I also work with AI infrastructure, local large language models (LLMs) and retri
 [![Nomic Embed](https://img.shields.io/static/v1?label=&message=Nomic%20Embed&color=2563EB&style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iNCIgY3k9IjE5IiByPSIyIi8%2BPGNpcmNsZSBjeD0iMTkiIGN5PSI1IiByPSIyIi8%2BPHBhdGggZD0iTTYgMTcgMTcgN20tNiAwaDZ2Nk00IDEwVjRoNm00IDE2aDZ2LTYiLz48L3N2Zz4%3D)](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
 [![RAG](https://img.shields.io/static/v1?label=&message=RAG&color=0F766E&style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iOSIgeT0iMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEiLz48cmVjdCB4PSIyIiB5PSIxNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEiLz48cmVjdCB4PSIxNiIgeT0iMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxIi8%2BPHBhdGggZD0iTTEyIDh2NEg1djRtNy00aDd2NCIvPjwvc3ZnPg%3D%3D)](https://huggingface.co/docs/transformers/model_doc/rag)
 
-## 🏆 Experience & achievements
+## Experience & achievements
 
 - **T1 IT Camp winner** — contributed to the AI Deputy Manager project, focusing on DevOps infrastructure and automation. ( the winner's certificate - https://clck.ru/3Wm3ZY )
 - **DevOps experience** — Linux server administration, CI/CD, container orchestration, security checks, monitoring and database backups.
